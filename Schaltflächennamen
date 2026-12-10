@@ -1,0 +1,33 @@
+Datei				File
+Bearbeiten			Edit
+Extras				Extras
+Hilfe				Help
+
+Öffnen				Open
+Beenden				Close
+Matrix speichern		Save Matrix
+
+Element hinzufügen		Add Element
+Elemente vertauschen		Swap Elements
+Element löschen			Delete Element
+Matrix zurücksetzen		Reset Matrix
+Matrix bewerten			Evaluate Matrix
+Matrix clustern			Cluster/ Partition Matrix
+
+Matrix auf Konsole ausgeben	Print out Matrix
+Zufallsmatrix erzeugen		Create Random Matrix
+
+Hilfe				Help
+Info				Info
+
+
+
+
+
+An welchem Index soll das neue Element hinzugefügt werden?
+Index für neues Element
+
+Wie soll das neue Element heißen?
+Name für neues Element
+
+
